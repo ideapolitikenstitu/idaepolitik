@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İdeaPolitik Enstitü</title>
+<meta name="claude:search" content="İdeaPolitik Enstitü için yeni web sitesi tasarımı. Ana sayfada son beş yazı ve son yayınlar, kategori sayfalarında o konunun yazıları ve YouTube yayınları, kişi sayfalarında her yazarın bütün yazı ve yayınları bulunur; arama vardır. Mavi üst bant, beyaz zemin, kalın dar başlıklar. Dijital yayın, haber-analiz portalı, düşünce kuruluşu sitesi.">
+<script>
+// img klasörü yoksa resmi ana dizinde ara
+document.addEventListener('error',v=>{const m=v.target;if(m.tagName!='IMG'||m.dataset.y)return;const s=m.getAttribute('src')||'';if(s.startsWith('img/'))m.src=s.slice(4)},true);
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Montserrat:ital,wght@0,800;1,600&family=Fira+Sans+Condensed:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#14161c;--mut:#5d6472;--line:#e2e5eb;--blue:#2348c7;--red:#c22d1e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.w{max-width:1272px;margin:0 auto;padding-inline:16px}
+h1,h2,h3,.cv{font-family:"Fira Sans Condensed","Arial Narrow",sans-serif;margin:0;font-weight:700}
+h1{font-size:clamp(32px,4vw,46px);line-height:1.1}h3{font-size:22px;line-height:1.25;text-wrap:pretty}
+p{margin:0}a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}h3 a:hover,a:hover h3,.big a:hover{color:var(--blue)}
+button,input,select{font:inherit;color:inherit}:focus-visible{outline:3px solid #7f9cff;outline-offset:3px}
+.m{font-size:13.5px;line-height:1.5;color:var(--mut);margin-top:9px}.m .k{color:var(--red);font-weight:700;text-transform:uppercase;font-size:13px}.m .n{color:var(--ink);font-weight:600}.m a:hover{text-decoration:underline;text-underline-offset:3px}.m i{font-style:normal;opacity:.6;margin:0 5px}
+.g4 .m .by{display:block}.g4 .m .by>i{display:none}
+.x{color:#474d5a;margin-top:10px;font-size:16px}
+.ph{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;margin-bottom:15px;background:#eef1f6}.ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.ph:hover img{transform:scale(1.035)}
+.cv{container-type:inline-size;position:absolute;inset:0;display:flex;align-items:center;padding:0 8%;overflow:hidden}.cv span{position:relative;font-weight:800;text-transform:uppercase;line-height:1.06;letter-spacing:-.02em}.cv svg{position:absolute;right:-6%;bottom:-10%;width:62%;opacity:.16}
+.lb{position:absolute;left:0;top:0;font:800 clamp(15px,1.35vw,19px)/1 "Fira Sans Condensed",sans-serif;text-transform:uppercase;padding:9px 12px 8px}.yk{aspect-ratio:16/9}.yk .lb{display:none}.yk.yedek .lb{display:block}.sr2{position:absolute;right:0;bottom:0;background:#14161c;color:#fff;font-size:13px;font-weight:600;padding:3px 9px;display:flex;gap:7px;align-items:center}
+.kp{container-type:inline-size;display:block;position:relative;aspect-ratio:4/5;overflow:hidden;background:#1a1f2c;color:#fff}.kp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.kp:hover img.f{transform:scale(1.04)}.kp::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d101a2e,#0d101a40 34%,#0d101ab8 68%,#0d101ae0)}
+.kp .am{inset:auto;top:5.5%;right:6%;width:14%;height:auto;z-index:2;filter:drop-shadow(0 0 2px #fff)}.kt{position:absolute;z-index:2;right:6%;left:6%;bottom:6%;text-align:right;font-family:Montserrat,Figtree,sans-serif}.kt i{display:block;font-weight:600;font-size:max(12px,4.3cqi);line-height:1.3;margin-bottom:2.5cqi}.kt h3{font:800 9cqi/1.08 Montserrat,Figtree,sans-serif;text-transform:uppercase;letter-spacing:-.01em;text-wrap:balance}.kt small{display:block;margin-top:4cqi;font-weight:800;font-size:max(11px,3.7cqi);opacity:.92}
+article .kp+.m{margin-top:12px}
+.sec{padding-top:clamp(42px,5vw,68px)}
+.hd{display:flex;align-items:center;gap:18px;margin-bottom:20px}.hd h2{font-size:22px;line-height:1.2;color:var(--red);text-transform:uppercase}.hd::before{content:"";order:1;flex:1;height:1px;background:var(--line)}.hd>:not(h2){order:2}
+.lnk{white-space:nowrap;color:var(--mut);font-size:15px;font-weight:500;min-height:44px;display:inline-flex;align-items:center;background:none;border:0;padding:0;cursor:pointer}.lnk:hover{color:var(--blue)}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 28px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}.g3 h3{font-size:24px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px;margin:0 -4px 8px;scrollbar-width:none}.chips button{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:600}.chips button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.more{display:block;margin:30px auto 0;min-height:48px;padding:0 26px;border:2px solid var(--ink);background:#fff;font-weight:700;cursor:pointer}.more:hover{background:var(--ink);color:#fff}
+[hidden]{display:none!important}
+@media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.g4,.g3{gap:28px 16px}.g3{grid-template-columns:minmax(0,1fr);gap:0}.g3 article{padding-bottom:16px;border-bottom:1px solid var(--line)}.g3 article+article{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:14px;padding:16px 0;align-content:start}.g3 article+article .ph{grid-row:1/4;margin:0;align-self:start}.g3 article+article h3{font-size:19px}.g4 h3{font-size:19px}.g4 .x{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.bar{background:var(--blue);color:#fff}.bar .w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:104px;gap:10px}.bar img{height:70px;width:auto}
+.soc{display:flex;gap:8px}.soc a{width:44px;height:44px;border-radius:50%;background:#ffffff24;display:grid;place-items:center}.soc a:hover{background:#fff;color:var(--blue)}
+.act{display:flex;gap:10px;justify-content:flex-end}.act a{min-height:44px;padding:0 18px;display:flex;align-items:center;font-weight:700;font-size:14px;white-space:nowrap;border:1px solid #ffffff80}.act a:hover{background:#fff;color:var(--blue)}.act .yt{background:var(--red);border-color:var(--red)}
+nav{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 8px #14161c0a}
+.nav{display:flex;justify-content:center;gap:clamp(12px,3.4vw,46px);position:relative}.nav>div{position:relative}
+.nav>a,.nav>div>button{display:flex;align-items:center;gap:7px;min-height:58px;padding:0;border:0;background:none;font-size:15px;font-weight:700;text-transform:uppercase;white-space:nowrap;cursor:pointer}.nav>a:hover,.nav>div>button:hover,.nav .on{color:var(--blue)}.nav .on{box-shadow:inset 0 -3px var(--blue)}
+.nav .sr{position:absolute;right:16px;width:44px;justify-content:flex-end}
+.dd{position:absolute;top:100%;left:-22px;min-width:220px;background:#fff;border-top:3px solid var(--blue);box-shadow:0 16px 36px #14161c26;padding:8px 22px 12px;display:none}.dd a{display:flex;align-items:center;min-height:44px;font-weight:600;border-bottom:1px solid var(--line);white-space:nowrap}.dd a:last-child{border:0}.dd a:hover{color:var(--blue)}.dd{width:max-content;font-size:16px}.dd.iki{grid-template-columns:max-content max-content;column-gap:34px;left:50%;translate:-50% 0}
+.op>.dd{display:block}.op>.dd.iki{display:grid}@media(hover:hover){.nav>div:hover>.dd{display:block}.nav>div:hover>.dd.iki{display:grid}}
+@media(max-width:700px){.bar .w{min-height:80px}.bar img{height:54px}.soc{gap:4px}.soc a{width:34px;height:44px;background:none}.act a:not(.yt){display:none}.act .yt{padding:0 12px}
+.nav{justify-content:space-between;gap:4px;padding-inline:12px}.nav>a,.nav>div>button{font-size:12.5px;min-height:50px;gap:4px}.nav>div{position:static}.nav svg{flex:none}.nav .sr{position:static;width:26px}.nav>div>button svg{width:8px}.dd,.dd.iki{left:0;right:0;width:auto;translate:none;padding-inline:16px}.dd.iki{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px}}
+@media(max-width:480px){.nav>div>button svg{display:none}.nav>a,.nav>div>button{font-size:12px}}
+</style>
+<div class="bar"><div class="w"><div class="soc"><a href="https://x.com/ideapolitik" aria-label="X"><svg width="17" height="17" viewBox="0 0 20 20"><path d="M2 2l16 16M18 2 2 18" stroke="currentColor" stroke-width="2.4"/></svg></a><a href="https://www.instagram.com/ideapolitikenstitu/" aria-label="Instagram"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="16" height="16" rx="4.5"/><circle cx="10" cy="10" r="3.8"/><path d="M14.6 5.4h.1" stroke-linecap="round"/></svg></a><a href="https://www.youtube.com/@%C4%B0deaPolitikEnstit%C3%BC" aria-label="YouTube"><svg width="21" height="16" viewBox="0 0 22 16"><path d="M4 0h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4zm5 4.5v7l6-3.500z" fill="currentColor" fill-rule="evenodd"/></svg></a></div>
+<a href="#anasayfa" aria-label="İdeaPolitik ana sayfa"><img src="img/logo-beyaz.png" alt="İdeaPolitik" width="385" height="143"></a>
+<div class="act"><a href="#raporlar">Raporlar</a><a class="yt" href="https://www.youtube.com/@%C4%B0deaPolitikEnstit%C3%BC?sub_confirmation=1">Abone ol</a></div></div></div>
+<nav id="menu" aria-label="Ana menü"><div class="w nav"><a href="#anasayfa">Ana sayfa</a>
+<div><button aria-expanded="false" data-g="yazi">Yazılar <svg width="11" height="8" viewBox="0 0 11 8" aria-hidden="true"><path d="m1 1.500 4.500 4.500L10 1.500" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="dd" id="d1"></div></div>
+<div><button aria-expanded="false" data-g="yayin">Yayınlar <svg width="11" height="8" viewBox="0 0 11 8" aria-hidden="true"><path d="m1 1.500 4.500 4.500L10 1.500" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="dd iki" id="d2"></div></div>
+<a href="#yazarlar">Yazarlar</a>
+<div><button aria-expanded="false" data-g="ens">Enstitü <svg width="11" height="8" viewBox="0 0 11 8" aria-hidden="true"><path d="m1 1.500 4.500 4.500L10 1.500" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="dd"><a href="#hakkimizda">Hakkımızda</a><a href="#raporlar">Raporlar</a><a href="#etkinlikler">Etkinlikler</a></div></div>
+<a class="sr" href="#ara" aria-label="Ara"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.600"><circle cx="8.500" cy="8.500" r="6"/><path d="m13 13 5.500 5.500"/></svg></a></div></nav>
+
+<main>
+<style>
+.five{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:28px}.five>article .ph{aspect-ratio:4/3.05;margin-bottom:18px}.big{font-size:clamp(30px,3.3vw,44px);line-height:1.12}.five>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 24px}.five>div h3{font-size:20px}.five>div .ph{margin-bottom:12px;aspect-ratio:4/2.75}.five>div .m .by{display:block}.five>div .m .by>i{display:none}
+.kb{margin-top:clamp(40px,5vw,66px)}.kh{border-top:2px solid var(--ink);padding-top:14px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;min-height:60px}.kh a{font:700 25px/1.2 "Fira Sans Condensed",sans-serif;display:inline-flex;align-items:center;gap:10px;min-height:44px}.kh a:hover{color:var(--blue)}
+.ar{display:flex;gap:8px}.ar button{width:44px;height:44px;border-radius:50%;border:0;background:#eef1f7;cursor:pointer;display:grid;place-items:center}.ar button:hover{background:var(--blue);color:#fff}
+.uc{display:grid;grid-template-columns:minmax(0,2.05fr) minmax(0,1fr) minmax(0,1.12fr)}.uc>*{padding-inline:22px}.uc>:first-child{padding-left:0}.uc>:last-child{padding-right:0}.uc>*+*{border-left:1px solid var(--line)}
+.bg .ph{aspect-ratio:16/10.5;margin-bottom:16px}.bg h2{font-size:clamp(26px,2.7vw,35px);line-height:1.13}.bg .x{font-size:17px}
+.or{display:grid;gap:20px;align-content:start}.or .kp{aspect-ratio:1/1.02}.or article+article{padding-top:20px;border-top:1px solid var(--line)}
+.kr{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 14px;padding:16px 0;border-bottom:1px solid var(--line);align-content:start}.kr:first-child{padding-top:0}.kr:last-child{border:0}.kr .ph{aspect-ratio:1;margin:0;grid-row:1/3;align-self:start}.kr h3{font-size:18px}.kr .m{margin-top:6px}.kr .m .by{display:block}.kr .m .by>i{display:none}
+.ik{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px}.ik .kp{aspect-ratio:16/10.4}.ik .kp .am{width:7%}.ik .kt{right:4%;left:20%;bottom:5%}.ik .kt i{font-size:max(13px,2.1cqi);margin-bottom:1.2cqi}.ik .kt small{font-size:max(12px,1.8cqi);margin-top:1.8cqi}.ik .kt h3{zoom:.62}
+.kar{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.kar article{flex:0 0 calc((100% - 60px)/4);scroll-snap-align:start}
+.yr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}.yr .bg h2{font-size:26px}.yr .kr:first-child{padding-top:18px}.yr .bg{padding-bottom:18px;border-bottom:1px solid var(--line)}
+@media(max-width:1000px){.uc{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.uc>:nth-child(2){padding-right:0}.uc>:last-child{grid-column:1/-1;border:0;padding:22px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}.uc>:last-child .kr{padding:14px 0;border-top:1px solid var(--line);border-bottom:0}.kar article{flex-basis:calc((100% - 40px)/3)}.ik{grid-template-columns:minmax(0,1fr);gap:10px}.ik .kr:first-child{padding-top:16px}}
+@media(max-width:640px){.kb{margin-top:38px}.uc{display:block}.uc>*{padding:0!important;border:0!important}.uc .or{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0 14px}.or article+article{padding:0;border:0}.uc>:last-child{display:block}.uc .kr{padding:14px 0!important}.kar{gap:14px;margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}.kar article{flex-basis:68vw}.ik .kp{aspect-ratio:1/1.02}.ik .kp .am{width:14%}.ik .kt{right:6%;left:6%}.ik .kt i{font-size:max(12px,4.3cqi)}.ik .kt small{font-size:max(11px,3.7cqi)}.ik .kt h3{zoom:1}.yr{grid-template-columns:minmax(0,1fr)}}
+.pp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 20px}.pp a{display:block}.av{position:relative;aspect-ratio:1;overflow:hidden;display:grid;place-items:center;container-type:inline-size;margin-bottom:12px;font:800 58px "Fira Sans Condensed",sans-serif;letter-spacing:-.03em}.av span{font-size:58cqi;transition:transform .3s}.pp a:hover .av span{transform:scale(1.08)}.pp h3{font-size:19px}.pp .m{margin-top:4px}
+@media(min-width:801px){.five>div article{display:flex;flex-direction:column}.five>div .kp{flex:1;aspect-ratio:auto;min-height:clamp(240px,23vw,300px)}}
+@media(max-width:1060px){.pp{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){.five{grid-template-columns:minmax(0,1fr)}.five>article .ph{margin-inline:-16px}.fst{padding-top:0!important}}
+@media(max-width:560px){.five>div{gap:26px 16px}.five>div h3{font-size:19px}.pp{gap:22px 14px}.pp h3{font-size:17px}}
+</style>
+<div data-v="anasayfa">
+<section class="w fst" style="padding-top:clamp(20px,3.4vw,42px)"><div class="five" id="h5"></div></section>
+<section class="sec"><div class="w"><div class="hd"><h2>Son yayınlar</h2><a class="lnk" href="#yayinlar">Bütün programlar</a></div><div class="g4" id="hv"></div></div></section>
+<div id="kat"></div>
+</div>
+<style>
+.pg{padding-top:clamp(28px,4vw,46px)}.pg>h1{margin-bottom:22px}
+.band{position:relative;overflow:hidden}.band .w{position:relative;padding-block:clamp(28px,4vw,50px)}.band h1{font-size:clamp(40px,6vw,76px);line-height:1;font-weight:800;text-transform:uppercase;letter-spacing:-.02em;max-width:86%}.band p{margin-top:10px;font-weight:600;color:var(--ink)}.band svg{position:absolute;right:max(-10px,calc(50vw - 640px));top:50%;translate:0 -50%;width:clamp(150px,22vw,270px);opacity:.2}
+.who{display:flex;align-items:center;gap:clamp(18px,3vw,36px)}.who .av{width:clamp(96px,15vw,176px);flex:none;margin:0}.who h1{text-transform:none;font-size:clamp(34px,5vw,60px);max-width:none}.who small{display:block;font:600 17px Figtree,sans-serif;margin-bottom:6px}
+.r{display:block;padding:16px 0;border-bottom:1px solid var(--line)}.r .m{margin-top:5px}
+.pn{display:flex;flex-wrap:wrap;gap:10px}.pn a{min-height:44px;padding:0 16px;display:flex;align-items:center;gap:8px;background:#f1f3f9;font-weight:600}.pn a:hover{background:var(--blue);color:#fff}.pn i{font-style:normal;font-weight:400;opacity:.7;font-size:14px}
+#ara-kutu{width:100%;min-height:60px;padding:0 20px;border:2px solid var(--ink);border-radius:0;background:#fff;font-size:20px}
+.about{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}.about p{font-size:18px;margin-bottom:18px;max-width:62ch}@media(max-width:700px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div data-v="dyn" id="dyn" hidden></div>
+<div data-v="yayinlar" hidden><div class="w pg"><h1>Yayınlar</h1><div class="g4" id="yv"></div></div><section class="sec"><div class="w"><div class="hd"><h2>Programlar</h2></div><div class="g4" id="yp"></div></div></section></div>
+<div data-v="yazarlar" hidden><div class="w pg"><h1>Yazarlar</h1><div class="pp" id="yk"></div></div><section class="sec"><div class="w"><div class="hd"><h2>Katkı verenler ve konuklar</h2></div><div class="pn" id="yg"></div></div></section></div>
+<div data-v="ara" hidden><div class="w pg"><h1>Ara</h1><input id="ara-kutu" type="search" placeholder="Yazı, yayın veya kişi" aria-label="Sitede ara"></div><div id="sonuc" aria-live="polite"></div></div>
+<div class="w pg" data-v="raporlar" hidden><h1>Raporlar</h1><div id="ra"></div></div>
+<div class="w pg" data-v="etkinlikler" hidden><h1>Etkinlikler</h1><div id="ea"></div></div>
+<div class="w pg" data-v="hakkimizda" hidden><h1>Hakkımızda</h1><div class="about"><div>
+<p>İdeaPolitik Siyasi Araştırma ve Düşünce Enstitüsü, Ocak 2024’te İstanbul’da kuruldu. Kamusal politikalar ve beşerî bilimler alanında projeler geliştiriyor.</p>
+<p>Siyasi, sosyal ve ekonomik konularda araştırma ve veri analizi yapıyor; kişilere, kurumlara, sivil topluma ve kamuya bilgi, görüş ve danışmanlık sunuyor.</p>
+<p>Çalışmalarında bilimsel ve etik ilkeleri, somut veriyi ve sosyal sorumluluğu esas alıyor.</p><a class="lnk" href="https://ideapolitik.com/hakkimizda/">Tam metni oku</a></div>
+<div><a class="r" href="https://ideapolitik.com/calisma-alanlarimiz/inceleme-ve-arastirma/"><h3>İnceleme ve araştırma</h3></a><a class="r" href="https://ideapolitik.com/calisma-alanlarimiz/danismanlik/"><h3>Danışmanlık</h3></a><a class="r" href="https://ideapolitik.com/calisma-alanlarimiz/organizasyon/"><h3>Organizasyon</h3></a><a class="r" href="https://ideapolitik.com/calisma-alanlarimiz/sureli-ve-suresiz-yayincilik/"><h3>Süreli ve süresiz yayıncılık</h3></a></div></div></div>
+</main>
+
+
+<style>
+footer{background:#f3f5fa;border-top:4px solid var(--blue);margin-top:clamp(52px,6vw,84px);padding-block:46px 26px}.ft{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:32px}footer img{height:62px;width:auto;margin-bottom:14px}footer a{display:flex;min-height:40px;align-items:center;font-weight:500}footer a:hover{color:var(--blue)}footer p{max-width:44ch;color:var(--mut)}footer .m{border-top:1px solid #d9deea;padding-top:18px;margin-top:28px;max-width:none}
+@media(max-width:640px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}.ft>:first-child{grid-column:1/-1}}
+</style>
+<footer><div class="w"><div class="ft"><div><img src="img/logo.png" alt="" width="385" height="143"><p>Siyasi araştırma ve düşünce enstitüsü, İstanbul. Yazılardaki görüşler yazarlarına aittir.</p><a href="mailto:ideapolitikenstitu@gmail.com" style="overflow-wrap:anywhere">ideapolitikenstitu@gmail.com</a></div>
+<div><a href="#yayinlar">Yayınlar</a><a href="#yazarlar">Yazarlar</a><a href="#raporlar">Raporlar</a><a href="#etkinlikler">Etkinlikler</a></div><div><a href="#hakkimizda">Hakkımızda</a><a href="https://x.com/ideapolitik">X</a><a href="https://www.instagram.com/ideapolitikenstitu/">Instagram</a><a href="https://www.youtube.com/@%C4%B0deaPolitikEnstit%C3%BC">YouTube</a></div></div>
+<p class="m">© 2026 İdeaPolitik Enstitü. Yeni site taslağı; içerik 25 Aralık 2026’da mevcut siteden ve YouTube kanalından alındı.</p></div></footer>
+
+<script src="data.js"></script>
+<script>{
+// YouTube kapağı yüklenemezse konu görseline dön
+document.addEventListener('error',v=>{const m=v.target;if(m.dataset?.y){m.src=m.dataset.y;delete m.dataset.y;m.parentNode.classList.add('yedek')}},true);
+const $=i=>document.getElementById(i),A=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+const e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),N='\u00a0',d=s=>{const[y,m,g]=s.split('-');return +g+N+A[m-1]+N+y},low=s=>s.toLocaleLowerCase('tr');
+const slug=s=>low(s).replace(/ı/g,'i').replace(/ə/g,'e').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const who=s=>s?s.split(', '):[];
+const P=POSTS.map(([t,s,date,by,cat,img,sum,w])=>({t,url:'https://ideapolitik.com/'+s+'/',date,by:who(by),cat,img,sum,w:w||cat}));
+const V=VIDEOS.map(([id,t,g,pr,date,len,cat,img])=>({id,t,img,url:'https://www.youtube.com/watch?v='+id,date,by:who(g),pr,len,cat}));
+// Kişiler: yazıları ve yayınlarıyla
+const K={};for(const[l,k]of[[P,'p'],[V,'v']])l.forEach(x=>x.by.forEach(n=>(K[slug(n)]??={n,p:[],v:[]})[k].push(x)));
+const tot=k=>k.p.length+k.v.length,ks=Object.values(K).sort((a,b)=>tot(b)-tot(a)||a.n.localeCompare(b.n,'tr'));
+// Renkler ve çizimler: [zemin, yazı, çizim]
+const KC={'Siyaset':['#e3eaff','#2348c7','<path d="M8 46h84v44H8zM30 46l10-36 34 9-7 27M36 60h28" />'],
+'Dış Politika':['#d5efec','#0c615c','<circle cx="50" cy="50" r="42"/><ellipse cx="50" cy="50" rx="18" ry="42"/><path d="M8 50h84M16 28h68M16 72h68"/>'],
+'Ekonomi':['#ffedb3','#7a4b00','<path d="M8 92V66h16v26M34 92V50h16v42M60 92V58h16v34M6 48l28-22 20 10 36-28M72 8h18v18"/>'],
+'Hukuk':['#ffe0da','#b3261a','<path d="M50 8v82M28 92h44M16 24h68M16 24 4 58h24zM84 24 72 58h24z"/>'],
+'Toplum':['#e9e1f8','#573193','<circle cx="50" cy="28" r="15"/><path d="M22 90c0-44 56-44 56 0"/><circle cx="16" cy="42" r="9"/><circle cx="84" cy="42" r="9"/><path d="M2 84c0-18 6-24 16-26M98 84c0-18-6-24-16-26"/>'],
+'Tarih':['#f1e5d8','#7a4526','<path d="M8 30 50 8l42 22zM18 38v38M39 38v38M61 38v38M82 38v38M10 82h80M4 92h92"/>'],
+'Teknoloji':['#def1de','#206130','<rect x="24" y="24" width="52" height="52"/><rect x="40" y="40" width="20" height="20"/><path d="M36 24V6M64 24V6M36 94V76M64 94V76M24 36H6M24 64H6M94 36H76M94 64H76"/>']};
+const PR={'Konjonktür':['#e3eaff','#2348c7','<path d="M4 76 24 52l16 14 22-40 14 18 20-34" /><circle cx="62" cy="26" r="5" fill="currentColor"/>'],
+'Grup Toplantısı':['#ffe0da','#b3261a','<path d="M22 50h56l-8 44H30zM50 50V26M50 26l14-10M10 50h80"/><circle cx="68" cy="14" r="6" fill="currentColor"/>'],
+'Adalet Sarkacı':['#ffe8d2','#94400b','<path d="M50 0 76 66"/><circle cx="80" cy="76" r="13" fill="currentColor"/><path d="M14 72a80 80 0 0 0 42 16" stroke-dasharray="3 7"/><path d="M25 3h50"/>'],
+'Sarı Öküz':['#ffdf70','#4a3300','<path d="M30 42C8 44 4 24 10 10c4 16 14 20 26 20h28c12 0 22-4 26-20 6 14 2 34-20 32l-6 34c-2 12-26 12-28 0z" fill="currentColor" stroke="none"/>'],
+'Kontratak':['#def1de','#206130','<path d="M6 32h66M54 12l20 20-20 20M94 70H30M48 50 28 70l20 20"/>'],
+'Dündem':['#d5efec','#0c615c','<circle cx="50" cy="50" r="42"/><path d="M50 22v28L30 62"/>'],
+'Gündem Özel':['#e9e1f8','#573193','<rect x="36" y="6" width="28" height="50" rx="14" fill="currentColor"/><path d="M22 42c0 38 56 38 56 0M50 72v20M32 93h36"/>'],
+'Politik A+':['#dfe4ec','#1d2c49','<path d="M6 88 34 12l28 76M16 62h36M78 20v32M62 36h32"/>'],
+'Piyasa Okumaları':['#ffedb3','#7a4b00','<path d="M14 92V58M38 92V34M62 92V48M86 92V14" stroke-width="13"/>'],
+'Haftaya Bakış':['#dff0fa','#125a86','<path d="M4 50c24-38 68-38 92 0-24 38-68 38-92 0z"/><circle cx="50" cy="50" r="14" fill="currentColor"/>'],
+'Modernleşen Türkiye':['#f1e5d8','#7a4526','<path d="M4 94V54l24-16v16l24-16v16l24-16v56zM80 94V8h12v86z" fill="currentColor" stroke="none"/>']};
+const PL=Object.values(KC);
+const art=ic=>`<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true">${ic}</svg>`;
+const fit=(s,mx)=>{const w=s.split(' ');return Math.min(mx,84/(.56*Math.max(...w.map(x=>x.length))),50/w.length).toFixed(1)};
+const cover=(s,[bg,c,ic],mx=34,dr)=>`<div class="cv" style="background:${bg};color:${c}">${dr?art(ic):''}<span style="font-size:${fit(s,mx)}cqi">${e(s).split(' ').join('<br>')}</span></div>`;
+const names=x=>x.by.length?`<span class="by"><i>—</i>${x.by.map(n=>`<a class="n" href="#kisi-${slug(n)}">${e(n)}</a>`).join(', ')}</span>`:'';
+const meta=(x,l=x.cat,h=slug(x.cat))=>`<p class="m"><a class="k" href="#${h}">${l}</a><i>—</i>${d(x.date)}${names(x)}</p>`;
+const media=(x,in_)=>`<a class="ph${x.id?' yk':''}" href="${x.url}" tabindex="-1" aria-hidden="true">${in_}</a>`;
+const post=(p,s,H='h3',cl='')=>`<article>${media(p,p.img?`<img src="img/${p.img}.jpg" alt="">`:cover(p.w,KC[p.cat]))}<${H} class="${cl}"><a href="${p.url}">${e(p.t)}</a></${H}>${meta(p)}${s&&p.sum?`<p class="x">${e(p.sum)}</p>`:''}</article>`;
+// Yazı kapağı: Instagram şablonu
+const kisa=t=>t.length>78?t.split(/(?<=\?)\s|[:–]\s|\s\|\s/)[0].replace(/[:–\s]+$/,''):t;
+const boy=t=>{const l=t.length,w=Math.max(...t.split(/[\s-]/).map(x=>x.length));return Math.min(l<13?15:l<24?12.5:l<38?10.4:l<56?8.8:l<80?7.5:l<110?6.6:5.8,86/(.76*w)).toFixed(1)};
+const kapak=(p,cl='')=>{const t=kisa(p.t),g=TALL.includes(p.img)?'p-'+p.img:p.img;return`<a class="kp ${cl}" href="${p.url}"><img class="f" src="img/${g}.jpg" alt=""><img class="am" src="img/amblem.png" alt=""><div class="kt"><i>${p.by.map(e).join(', ')} yazdı.</i><h3 style="font-size:${boy(t)}cqi">${e(t)}</h3><small>İdeaPolitik Enstitü</small></div></a>`};
+const TALL=['adalet','elektrik','lojistik','maginot','dijital','tbmm','sirbistan','lira'];
+const kpost=(p,s)=>`<article>${kapak(p)}<p class="m"><a class="k" href="#${slug(p.cat)}">${p.cat}</a><i>—</i>${d(p.date)}</p>${s&&p.sum?`<p class="x">${e(p.sum)}</p>`:''}</article>`;
+const vid=v=>`<article>${media(v,`<img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" data-y="img/${v.img}.jpg" alt=""><span class="lb" style="background:${PR[v.pr][0]};color:${PR[v.pr][1]}">${v.pr}</span><span class="sr2"><svg width="9" height="11" viewBox="0 0 9 11"><path d="M0 0v11l9-5.500z" fill="#fff"/></svg>${v.len}</span>`)}<h3><a href="${v.url}">${e(v.t)}</a></h3>${meta(v,v.pr,'program-'+slug(v.pr))}</article>`;
+const five=l=>`${post(l[0],1,'h2','big')}<div>${l.slice(1,5).map(p=>kpost(p)).join('')}</div>`;
+const cnt=(p,v)=>[p&&p+' yazı',v&&v+' yayın'].filter(Boolean).join(' · ');
+const kol=n=>PL[[...n].reduce((a,c)=>a+c.charCodeAt(0),0)%PL.length];
+const av=n=>`<div class="av" style="background:${kol(n)[0]};color:${kol(n)[1]}"><span>${n.split(' ').filter(w=>w.length>2).map(w=>w[0]).filter((x,i,a)=>!i||i==a.length-1).join('')}</span></div>`;
+const kart=k=>`<a href="#kisi-${slug(k.n)}">${av(k.n)}<h3>${e(k.n)}</h3><p class="m">${cnt(k.p.length,k.v.length)}</p></a>`;
+// Bölüm: ilk 8 öğe, gerisi düğmeyle
+let L=[];const sec=(t,l,f)=>{if(!l.length)return'';const i=L.push([l,f,8])-1;return`<section class="sec"><div class="w"><div class="hd"><h2>${t}</h2></div><div class="g4" id="l${i}">${l.slice(0,8).map(f).join('')}</div>${l.length>8?`<button class="more" data-l="${i}">Daha fazla göster</button>`:''}</div></section>`};
+const P1=p=>kpost(p,1);
+$('h5').innerHTML=five(P);$('hv').innerHTML=V.slice(0,4).map(vid).join('');
+// Ana sayfa kategori bölümleri: ilk beş yazıyı ve aynı görseli tekrarlamadan seçer
+{const ilk=P.slice(0,5),sc=(c,n,on='')=>{const o=on&&P.find(p=>p.cat==c&&p.url.includes('/'+on)),g=new Set(o?[o.img]:[]),r=o?[o]:[];for(const p of P)if(r.length<n&&p.cat==c&&p!=o&&!ilk.includes(p)&&!g.has(p.img)){g.add(p.img);r.push(p)}return r};
+const ok=y=>`<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="${y}" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>`,bas=(c,x='')=>`<div class="kh"><a href="#${slug(c)}">${c}${ok('m6 3 6 6-6 6')}</a>${x}</div>`;
+const bg=(p,g)=>`<div class="bg"><article><a class="ph" href="${p.url}" tabindex="-1" aria-hidden="true"><img src="img/${g||p.img}.jpg" alt=""></a><h2><a href="${p.url}">${e(p.t)}</a></h2>${p.sum?`<p class="x">${e(p.sum)}</p>`:''}${meta(p)}</article></div>`;
+const sr=p=>`<article class="kr"><a class="ph" href="${p.url}" tabindex="-1" aria-hidden="true"><img src="img/${p.img}.jpg" alt=""></a><h3><a href="${p.url}">${e(p.t)}</a></h3><p class="m">${d(p.date)}${names(p)}</p></article>`;
+const uc=(c,on,g)=>{const l=sc(c,7,on);return`<section class="kb"><div class="w">${bas(c)}<div class="uc">${bg(l[0],g)}<div class="or">${l.slice(1,3).map(p=>kpost(p)).join('')}</div><div>${l.slice(3,7).map(sr).join('')}</div></div></div></section>`};
+const kar=c=>`<section class="kb"><div class="w">${bas(c,`<div class="ar"><button data-k="-1" aria-label="Önceki yazılar">${ok('m11 3-6 6 6 6')}</button><button data-k="1" aria-label="Sonraki yazılar">${ok('m7 3 6 6-6 6')}</button></div>`)}<div class="kar" tabindex="0" aria-label="${c} yazıları">${sc(c,8).map(p=>kpost(p)).join('')}</div></div></section>`;
+const ik=(c,on)=>{const l=sc(c,5,on);return`<section class="kb"><div class="w">${bas(c)}<div class="ik">${kapak(l[0])}<div>${l.slice(1).map(sr).join('')}</div></div></div></section>`};
+const yr=(c,on)=>{const l=sc(c,3,on);return`<div>${bas(c)}${bg(l[0])}${l.slice(1).map(sr).join('')}</div>`};
+$('kat').innerHTML=uc('Siyaset','turkiyenin-eskiyen','manset')+ik('Dış Politika','sol-krose')+kar('Ekonomi')+uc('Hukuk','silivride-cat')+kar('Toplum')+`<section class="kb"><div class="w yr">${yr('Tarih','osmanli-turk')}${yr('Teknoloji','dijital-fasizm-iii')}</div></section>`;
+const kay=(k,n)=>k.scrollBy({left:n*(k.firstElementChild.offsetWidth+20),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('kat').addEventListener('click',v=>{const b=v.target.closest('[data-k]');if(b)kay(b.closest('.w').querySelector('.kar'),+b.dataset.k)});
+$('kat').addEventListener('keydown',v=>{if(v.target.classList.contains('kar')&&/^Arrow(Left|Right)$/.test(v.key)){v.preventDefault();kay(v.target,v.key=='ArrowRight'?1:-1)}})}
+const yz=ks.filter(k=>k.p.length+k.v.length>4);$('yk').innerHTML=yz.map(kart).join('');
+$('yg').innerHTML=ks.filter(k=>!yz.includes(k)).sort((a,b)=>a.n.localeCompare(b.n,'tr')).map(k=>`<a href="#kisi-${slug(k.n)}">${e(k.n)} <i>${tot(k)}</i></a>`).join('');
+$('yv').innerHTML=V.slice(0,8).map(vid).join('');
+$('yp').innerHTML=Object.keys(PR).map(p=>{const l=V.filter(v=>v.pr==p);return`<article><a class="ph" href="#program-${slug(p)}" tabindex="-1" aria-hidden="true">${cover(p,PR[p],21,1)}</a><h3><a href="#program-${slug(p)}">${p}</a></h3><p class="m">${l.length} yayın</p></article>`}).join('');
+const lr=([t,u,m])=>`<a class="r" href="https://ideapolitik.com/${u}/"><h3>${e(t)}</h3><p class="m">${m}</p></a>`;$('ra').innerHTML=REPORTS.map(lr).join('');$('ea').innerHTML=EVENTS.map(lr).join('');
+const band=([bg,c,ic],t,s)=>`<div class="band" style="background:${bg};color:${c}">${art(ic)}<div class="w"><h1>${t}</h1><p>${s}</p></div></div>`;
+const dyn=h=>{let k;L=[];
+if(k=Object.keys(KC).find(c=>slug(c)==h)){const p=P.filter(x=>x.cat==k),v=V.filter(x=>x.cat==k),w=ks.map(q=>[q,q.p.filter(x=>x.cat==k).length+q.v.filter(x=>x.cat==k).length]).filter(q=>q[1]).sort((a,b)=>b[1]-a[1]).slice(0,6).map(q=>q[0]);
+return[k,band(KC[k],k,cnt(p.length,v.length))+`<section class="sec" style="padding-top:36px"><div class="w five">${five(p)}</div></section>`+sec(k+' yayınları',v,vid)+sec('Diğer yazılar',p.slice(5),P1)+`<section class="sec"><div class="w"><div class="hd"><h2>Bu konuda öne çıkanlar</h2></div><div class="pp">${w.map(kart).join('')}</div></div></section>`]}
+if(h.startsWith('program-')&&(k=Object.keys(PR).find(c=>'program-'+slug(c)==h))){const v=V.filter(x=>x.pr==k);return[k,band(PR[k],k,cnt(0,v.length))+sec('Bölümler',v,vid)]}
+if(h.startsWith('kisi-')&&(k=K[h.slice(5)])){const[bg,c]=kol(k.n);return[k.n,`<div class="band" style="background:#f3f5fa"><div class="w who">${av(k.n)}<div><h1>${TITLES[k.n]?`<small>${TITLES[k.n]}</small>`:''}${e(k.n)}</h1><p>${cnt(k.p.length,k.v.length)}</p></div></div></div>`+sec('Yazıları',k.p,P1)+sec('Yayınları',k.v,vid)]}};
+const bul=()=>{const q=low($('ara-kutu').value.trim());L=[];if(q.length<2){$('sonuc').innerHTML=sec('En yeni yazılar',P.slice(0,8),P1);return}
+const m=x=>low(x.t+' '+x.by.join(' ')+' '+x.cat+' '+(x.pr||'')).includes(q),k=ks.filter(k=>low(k.n).includes(q)).slice(0,6);
+$('sonuc').innerHTML=(k.length?`<section class="sec"><div class="w"><div class="hd"><h2>Kişiler</h2></div><div class="pp">${k.map(kart).join('')}</div></div></section>`:'')+sec('Yazılar',P.filter(m),P1)+sec('Yayınlar',V.filter(m),vid)||'<p class="w" style="padding-top:28px">Sonuç yok. Daha kısa bir sözcük veya bir yazar adı deneyin.</p>'};
+$('ara-kutu').oninput=bul;
+$('d1').innerHTML=Object.keys(KC).map(c=>`<a href="#${slug(c)}">${c}</a>`).join('');$('d2').innerHTML='<a href="#yayinlar">Son yayınlar</a>'+Object.keys(PR).filter(p=>p!='Piyasa Okumaları').map(p=>`<a href="#program-${slug(p)}">${p}</a>`).join('');
+const dg=[...document.querySelectorAll('.nav>div')],mo=x=>dg.forEach(g=>{const o=g==x&&!g.classList.contains('op');g.classList.toggle('op',o);g.firstElementChild.setAttribute('aria-expanded',o)});
+dg.forEach(g=>g.firstElementChild.onclick=()=>mo(g));addEventListener('keydown',v=>{if(v.key=='Escape')mo()});
+const show=()=>{let h=location.hash.slice(1)||'anasayfa',v=[...document.querySelectorAll('[data-v]')],t=h;const y=dyn(h);if(y){$('dyn').innerHTML=y[1];t='dyn'}else if(!v.some(x=>x.dataset.v==h))t=h='anasayfa';
+v.forEach(x=>x.hidden=x.dataset.v!=t);const G=h.startsWith('program-')||h=='yayinlar'?'yayin':Object.keys(KC).some(c=>slug(c)==h)?'yazi':['hakkimizda','raporlar','etkinlikler'].includes(h)?'ens':h.startsWith('kisi-')?'yazarlar':h;document.querySelectorAll('.nav>a:not(.sr),.nav>div>button').forEach(a=>a.classList.toggle('on',(a.dataset.g||a.hash.slice(1))==G));mo();scrollTo(0,0);if(h=='ara'){bul();$('ara-kutu').focus()}};
+addEventListener('hashchange',show);
+document.addEventListener('click',v=>{if(v.target.closest('.dd a')){mo();document.activeElement.blur()}else if(!v.target.closest('.nav>div'))mo();const b=v.target.closest('[data-l]');if(!b)return;const x=L[b.dataset.l],g=$('l'+b.dataset.l);g.insertAdjacentHTML('beforeend',x[0].slice(x[2],x[2]+12).map(x[1]).join(''));x[2]+=12;if(x[2]>=x[0].length)b.remove()});
+show();
+}
+</script></body></html>
